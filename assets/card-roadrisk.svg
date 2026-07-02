@@ -1,0 +1,29 @@
+<svg width="590" height="176" viewBox="0 0 590 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="roadrisk-ai">
+  <style>
+    .title { font: 700 19px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #BC8CFF; }
+    .desc { font: 400 13.5px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #C9D1D9; }
+    .stack { font: 600 12px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #8B949E; }
+    .tag { font: 700 11px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #BC8CFF; letter-spacing: 0.8px; }
+  </style>
+  <rect x="0.5" y="0.5" width="589" height="175" rx="12" fill="#161B22" stroke="#30363D"/>
+  <rect x="0.5" y="0.5" width="589" height="175" rx="12" fill="url(#glow4)"/>
+  <defs>
+    <radialGradient id="glow4" cx="0.12" cy="0" r="1.1">
+      <stop offset="0" stop-color="#BC8CFF" stop-opacity="0.07"/>
+      <stop offset="0.55" stop-color="#BC8CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- map pin / gauge icon -->
+  <g transform="translate(26 22)">
+    <path d="M14 0 C21.7 0 28 6.3 28 14 C28 24.5 14 34 14 34 C14 34 0 24.5 0 14 C0 6.3 6.3 0 14 0 Z" fill="none" stroke="#BC8CFF" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M8 16 A6.5 6.5 0 0 1 20 16" fill="none" stroke="#F0883E" stroke-width="2" stroke-linecap="round"/>
+    <path d="M14 16 L18 11" stroke="#E6EDF3" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <rect x="474" y="24" width="90" height="22" rx="11" fill="#251536" stroke="#4B2E70"/>
+  <text class="tag" x="519" y="39" text-anchor="middle">ML &#183; GEO</text>
+  <text class="title" x="72" y="45">roadrisk-ai</text>
+  <text class="desc" x="26" y="86">Classifies traffic accident risk from live weather and geolocation.</text>
+  <text class="desc" x="26" y="107">Interactive map, location-aware local time, and a color-coded</text>
+  <text class="desc" x="26" y="128">risk gauge, refreshed from live APIs.</text>
+  <text class="stack" x="26" y="156">Random Forest &#183; Streamlit &#183; Open-Meteo &#183; Photon / Nominatim</text>
+</svg>

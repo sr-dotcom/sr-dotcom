@@ -1,95 +1,66 @@
 <!--
-  GitHub Profile README — sr-dotcom
-  Palette: GitHub-native dark
-    bg #0D1117 · card #161B22 · border #30363D
-    title #58A6FF · accent #3FB950 · text #C9D1D9 · muted #8B949E
-  All SVG widgets pass hex colors to match.
+  GitHub Profile README, sr-dotcom
+  Design system: GitHub-native dark, self-hosted SVG assets in /assets
+    bg #0D1117 / card #161B22 / border #30363D
+    blue #58A6FF / green #3FB950 / orange #F0883E / purple #BC8CFF
+  All assets are hand-crafted SVGs committed to this repo. No third-party widgets.
 -->
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F2937&height=180&section=header&text=Naga%20Sathwik%20Reddy%20Gona&fontSize=38&fontColor=58A6FF&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20Applied%20AI&descSize=16&descAlignY=60&descAlign=50" alt="header" />
-
-<a href="https://github.com/sr-dotcom">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=22&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=MS+DSBA+%E2%80%94+UNC+Charlotte;Building%2C+learning%2C+and+shipping+in+the+open;Open+to+Data%2C+ML%2C+AI%2C+and+Analytics+roles" alt="typing" />
-</a>
+  <img src="assets/hero.svg" alt="Naga Sathwik Reddy Gona. Data Science, Machine Learning, Applied AI." width="100%"/>
+</div>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/naga-sathwik-reddy-gona/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:sathwickreddy2@gmail.com">
-  <img src="https://img.shields.io/badge/Email-58A6FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=sr-dotcom&color=58A6FF&style=for-the-badge&label=Profile+Views" alt="views" />
+I build applied ML and LLM systems end to end: problem framing, retrieval pipelines, classical ML, evaluation, and self-hosted deployment. Everything below runs on infrastructure I own, Docker-deployed behind Cloudflare, with tests and CI gates that actually run.
 
-</div>
-
----
-
-### About
-
-I build applied data, ML, and AI systems end-to-end — from problem framing to retrieval pipelines, classical ML, evaluation, and self-hosted deployment.
-
-MS in Data Science & Business Analytics at UNC Charlotte (May 2026). I work across Python, FastAPI, Next.js, and the modern LLM stack — citation-grounded RAG, structured evaluation (RAGAS, golden suites), explainable ML (XGBoost + SHAP), and dashboards for decision support.
-
-Everything I build runs on infrastructure I own — self-hosted under Cloudflare, Docker-deployed, with CI gates and tests that actually run.
-
----
+<br/>
 
 ### Featured Projects
 
 <table>
   <tr>
-    <th align="left">Project</th>
-    <th align="left">What it does</th>
-    <th align="left">Stack</th>
+    <td width="50%">
+      <a href="https://github.com/sr-dotcom/policy-rag-assistant">
+        <img src="assets/card-policy-rag.svg" alt="policy-rag-assistant" width="100%"/>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/sr-dotcom/bowtie-risk-analytics-oilgas">
+        <img src="assets/card-bowtie.svg" alt="bowtie-risk-analytics-oilgas" width="100%"/>
+      </a>
+    </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/sr-dotcom/policy-rag-assistant"><b>policy-rag-assistant</b></a></td>
-    <td>Citation-grounded LLM assistant for UNC Charlotte academic policy — refuses out-of-scope queries, traces every claim to a source, RAGAS-evaluated, 359 unit tests, golden suite + retrieval evaluation.</td>
-    <td>FastAPI · Claude Sonnet · ChromaDB · BM25 + RRF · Docker · Cloudflare Tunnel</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/sr-dotcom/bowtie-risk-analytics-oilgas"><b>bowtie-risk-analytics-oilgas</b></a></td>
-    <td>ML system predicting safety-barrier failure in oil & gas incidents — cascading XGBoost with SHAP explanations, hybrid RAG over BSEE and CSB investigation reports.</td>
-    <td>FastAPI · Next.js · XGBoost · SHAP · SentenceTransformers · FAISS</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/sr-dotcom/aum-revenue-liquidity-planning-dashboard"><b>aum-revenue-liquidity-planning-dashboard</b></a></td>
-    <td>Revenue forecasting and liquidity-risk planning for a simulated manufacturer — what-if scenarios, cash-flow simulation, working-capital metrics (DSO, DIO, DPO).</td>
-    <td>Streamlit · scikit-learn · Pandas · FRED macro data</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/sr-dotcom/roadrisk-ai"><b>roadrisk-ai</b></a></td>
-    <td>Traffic accident risk classifier with live weather and geolocation — interactive map, location-aware time, color-coded risk gauge.</td>
-    <td>Streamlit · Random Forest · Open-Meteo · Photon / Nominatim</td>
+    <td width="50%">
+      <a href="https://github.com/sr-dotcom/aum-revenue-liquidity-planning-dashboard">
+        <img src="assets/card-aum.svg" alt="aum-revenue-liquidity-planning-dashboard" width="100%"/>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/sr-dotcom/roadrisk-ai">
+        <img src="assets/card-roadrisk.svg" alt="roadrisk-ai" width="100%"/>
+      </a>
+    </td>
   </tr>
 </table>
 
----
+### Open Source
 
-### Tech Stack
+Recent upstream contributions to projects I use.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,fastapi,nextjs,react,docker,sklearn,postgres,git,vscode&theme=dark" alt="stack" />
-</p>
+| Status | Project | Contribution |
+|:---|:---|:---|
+| <img src="assets/pill-merged.svg" alt="Merged" height="22"/> | [wemake-services/django-modern-rest](https://github.com/wemake-services/django-modern-rest) (1.3k stars) | [Renamed the default OpenAPI title and documented OpenAPIConfig fields](https://github.com/wemake-services/django-modern-rest/pull/1109) |
+| <img src="assets/pill-pr.svg" alt="Docs PR" height="22"/> | [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) (15k stars) | [Quickstart clarification: the WebUI runs the agent in-process](https://github.com/nesquena/hermes-webui/pull/5015) |
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/RAG-58A6FF?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/RAGAS-3FB950?style=flat-square" alt="RAGAS" />
-  <img src="https://img.shields.io/badge/XGBoost-EB6C2D?style=flat-square" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/SHAP-9C7CF4?style=flat-square" alt="SHAP" />
-  <img src="https://img.shields.io/badge/ChromaDB-FFB300?style=flat-square" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Tableau-1F77B4?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-</p>
+More in flight. I aim for a couple of focused open source sessions every week.
 
----
+### Skills
+
+<div align="center">
+  <img src="assets/skills.svg" alt="Skills: ML and Modeling, LLM and RAG, Data and BI, Engineering and Deployment" width="100%"/>
+</div>
 
 ### How My Stack Connects
 
@@ -106,25 +77,10 @@ flowchart LR
     D --> E
 ```
 
----
-
-### GitHub Activity
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sr-dotcom&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&count_private=true&include_all_commits=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sr-dotcom&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" alt="top-langs" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sr-dotcom&bg_color=0D1117&color=58A6FF&line=3FB950&point=C9D1D9&area=true&area_color=58A6FF&hide_border=true&custom_title=Contribution+Activity" alt="activity-graph" />
-</p>
-
----
-
 ### Education
 
 <details>
-<summary><b>MS in Data Science & Business Analytics — UNC Charlotte (Aug 2024 – May 2026)</b></summary>
+<summary><b>MS in Data Science &amp; Business Analytics, UNC Charlotte (Aug 2024 to May 2026)</b></summary>
 
 <br/>
 
@@ -134,16 +90,18 @@ Applied work across LLM systems, machine learning, BI, decision modeling, and pr
 
 </details>
 
----
-
 ### Currently
 
+- Contributing upstream to DS and ML tooling I use, a couple of sessions each week.
 - Polishing `policy-rag-assistant` and `bowtie-risk-analytics-oilgas` toward recruiter-grade documentation, evaluation, and deployment.
-- Open to **full-time roles** in Data Science, ML Engineering, Applied AI, Analytics Engineering, and BI — starting on F1 OPT (July 6, 2026).
-- Best way to reach me: **[LinkedIn](https://www.linkedin.com/in/naga-sathwik-reddy-gona/)** or **[email](mailto:sathwickreddy2@gmail.com)**.
+- Open to **full time roles** in Data Science, ML Engineering, Applied AI, Analytics Engineering, and BI.
 
 <br/>
 
 <div align="center">
+  <a href="https://www.linkedin.com/in/naga-sathwik-reddy-gona/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"/></a>
+  &nbsp;&nbsp;
+  <a href="mailto:sathwickreddy2@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="40"/></a>
+  <br/><br/>
   <sub>Built in the open. Shipped on infrastructure I own.</sub>
 </div>

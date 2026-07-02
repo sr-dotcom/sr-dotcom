@@ -1,0 +1,9 @@
+<svg width="66" height="22" viewBox="0 0 66 22" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Docs PR">
+  <rect x="0.5" y="0.5" width="65" height="21" rx="10.5" fill="#0D2440" stroke="#1F4874"/>
+  <g stroke="#58A6FF" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <circle cx="13" cy="6.5" r="2.2"/>
+    <circle cx="13" cy="15.5" r="2.2"/>
+    <path d="M13 8.7 V13.3"/>
+  </g>
+  <text x="24" y="15.5" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#58A6FF">Docs</text>
+</svg>
