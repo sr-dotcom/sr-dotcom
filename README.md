@@ -12,7 +12,7 @@
 
 <br/>
 
-I build applied ML and LLM systems end to end: problem framing, retrieval pipelines, classical ML, evaluation, and self-hosted deployment. Everything below runs on infrastructure I own, Docker-deployed behind Cloudflare, with tests and CI gates that actually run.
+I build applied ML and LLM systems end to end: problem framing, retrieval pipelines, classical ML, evaluation, and deployment. The focus is models that ship with tests and CI gates, not notebooks that stall.
 
 <br/>
 
@@ -62,20 +62,11 @@ More in flight. I aim for a couple of focused open source sessions every week.
   <img src="assets/skills.svg" alt="Skills: ML and Modeling, LLM and RAG, Data and BI, Engineering and Deployment" width="100%"/>
 </div>
 
-### How My Stack Connects
+### From Notebook to Production
 
-```mermaid
-flowchart LR
-    classDef src   fill:#0D1117,stroke:#30363D,color:#C9D1D9
-    classDef build fill:#161B22,stroke:#58A6FF,color:#58A6FF
-    classDef ship  fill:#161B22,stroke:#3FB950,color:#3FB950
-
-    A["Python · TypeScript"]:::src --> B["FastAPI · Next.js · Streamlit"]:::build
-    B --> C["scikit-learn · XGBoost · SHAP"]:::build
-    B --> D["ChromaDB · Claude · BM25 + RRF"]:::build
-    C --> E["Docker · Cloudflare Tunnel · Ubuntu 24.04"]:::ship
-    D --> E
-```
+<div align="center">
+  <img src="assets/pipeline.svg" alt="Pipeline: data and features, models, evaluation, ship with Docker and Coolify" width="100%"/>
+</div>
 
 ### Education
 
@@ -103,5 +94,5 @@ Applied work across LLM systems, machine learning, BI, decision modeling, and pr
   &nbsp;&nbsp;
   <a href="mailto:sathwickreddy2@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="40"/></a>
   <br/><br/>
-  <sub>Built in the open. Shipped on infrastructure I own.</sub>
+  <sub>Built in the open.</sub>
 </div>

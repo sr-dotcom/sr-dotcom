@@ -74,7 +74,7 @@
     <text class="item" x="940" y="105">FastAPI</text>
     <text class="item" x="940" y="135">Next.js + TypeScript</text>
     <text class="item" x="940" y="165">Docker</text>
-    <text class="item" x="940" y="195">Cloudflare Tunnel</text>
+    <text class="item" x="940" y="195">Coolify (self-hosted PaaS)</text>
     <text class="item" x="940" y="225">Git + CI</text>
     <text class="item" x="940" y="255">Linux (Ubuntu Server)</text>
     <text class="item" x="940" y="285">Testing with pytest</text>

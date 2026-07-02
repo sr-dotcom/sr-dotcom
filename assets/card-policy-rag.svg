@@ -24,5 +24,5 @@
   <text class="desc" x="26" y="86">Citation-grounded assistant for UNC Charlotte academic policy. Every claim</text>
   <text class="desc" x="26" y="107">traces to a source and out-of-scope questions get refused, not guessed.</text>
   <text class="desc" x="26" y="128">RAGAS-evaluated with a golden suite and 359 unit tests.</text>
-  <text class="stack" x="26" y="156">FastAPI &#183; Claude &#183; ChromaDB &#183; BM25 + RRF &#183; Docker &#183; Cloudflare</text>
+  <text class="stack" x="26" y="156">FastAPI &#183; Claude &#183; ChromaDB &#183; BM25 + RRF &#183; Docker</text>
 </svg>
