@@ -2,9 +2,6 @@
   <style>
     .head { font: 700 16px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6EDF3; letter-spacing: 0.3px; }
     .item { font: 400 13.5px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #C9D1D9; }
-    .col { opacity: 0; animation: rise 0.6s ease-out forwards; }
-    .c1 { animation-delay: 0.05s; } .c2 { animation-delay: 0.2s; } .c3 { animation-delay: 0.35s; } .c4 { animation-delay: 0.5s; }
-    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
   </style>
   <rect x="0.5" y="0.5" width="1199" height="371" rx="14" fill="#0D1117" stroke="#30363D"/>
 
