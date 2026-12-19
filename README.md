@@ -1,11 +1,3 @@
-<!--
-  GitHub Profile README, sr-dotcom
-  Design system: GitHub-native dark, self-hosted SVG assets in /assets
-    bg #0D1117 / card #161B22 / border #30363D
-    blue #58A6FF / green #3FB950 / orange #F0883E / purple #BC8CFF
-  All assets are hand-crafted SVGs committed to this repo. No third-party widgets.
--->
-
 <div align="center">
   <img src="assets/hero.svg" alt="Naga Sathwik Reddy Gona. AI Engineer. LLM and RAG systems, applied ML, data pipelines." width="100%"/>
 </div>
@@ -20,7 +12,7 @@ I build LLM apps, machine learning systems and data pipelines. I test again befo
 
 | System | What it does | Measured |
 |:---|:---|:---|
-| [Policy RAG Assistant](https://policy.gnsr.dev) ([code](https://github.com/sr-dotcom/policy-rag-assistant)) | Answers university policy questions and cites its sources. Team of two, I was the primary developer | On 48 questions, embedding search found the right document in the top four results about nine times in ten (Recall@4 of 0.90). 359 unit tests run on every push |
+| [Policy RAG Assistant](https://policy.gnsr.dev) ([code](https://github.com/sr-dotcom/policy-rag-assistant)) | Answers university policy questions and cites its sources. Team of two, I was the primary developer | On 48 questions, embedding search found the right document in the top four results about nine times in ten (Recall@4 of 0.90). More than 370 unit tests run on every push |
 | [Bowtie Risk Analytics](https://bowtie.gnsr.dev) ([code](https://github.com/sr-dotcom/bowtie-risk-analytics-oilgas)) | Given one failed safety barrier in an oil and gas incident, such as a pressure relief valve, predicts which others are likely to fail. Team of four: two teammates designed the model; I led the project, re-tested the model and deployed the app | AUC 0.763 ± 0.066 over five folds, with no accident report shared between training and test |
 | Document OCR pipeline* | Fills eight fields from identity and school documents, every three hours | 430 of 431 scheduled runs succeeded, Oct 26 to Dec 18, 2026 |
 | Home-price ETL* | Loads city home prices into Azure SQL every week | Covers the cities of 433 of 452 schools |
@@ -60,7 +52,7 @@ I build LLM apps, machine learning systems and data pipelines. I test again befo
 ### Skills
 
 <div align="center">
-  <img src="assets/skills.svg" alt="Skills in generative AI, machine learning, data engineering and engineering" width="100%"/>
+  <img src="assets/skills.svg" alt="Skills. Generative AI: LLMs and RAG, prompt engineering, tool calling, hybrid search, Claude API, OpenAI API, ChromaDB, FAISS, RAGAS evaluation. Machine learning: Python (pandas, NumPy), PyTorch, Hugging Face Transformers, NLP, XGBoost, SHAP, scikit-learn, OCR (Tesseract, RapidOCR), model deployment. Data engineering: SQL, ETL pipelines, data quality, PySpark, Databricks, Delta Lake, Event Hubs (Kafka), Azure SQL, MongoDB. Engineering: FastAPI, REST APIs, Docker, Azure Functions, AWS, GitHub Actions (CI/CD), unit testing (pytest), TypeScript (Next.js), JavaScript (Node.js)." width="100%"/>
 </div>
 
 ### Education
