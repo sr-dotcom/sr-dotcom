@@ -1,4 +1,4 @@
-<svg width="590" height="176" viewBox="0 0 590 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="bowtie-risk-analytics-oilgas">
+<svg width="590" height="176" viewBox="0 0 590 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="bowtie-risk-analytics-oilgas. Given one failed safety barrier in an oil and gas incident, predicts which others are likely to fail. AUC 0.763, with no accident report shared between training and test. SHAP shows what drove each result.">
   <style>
     .title { font: 700 19px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #3FB950; }
     .desc { font: 400 13.5px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #C9D1D9; }
@@ -22,8 +22,8 @@
   <rect x="474" y="24" width="90" height="22" rx="11" fill="#0F2E17" stroke="#1F5B30"/>
   <text class="tag" x="519" y="39" text-anchor="middle">ML &#183; XAI</text>
   <text class="title" x="72" y="45">bowtie-risk-analytics-oilgas</text>
-  <text class="desc" x="26" y="86">Predicts safety-barrier failure in oil and gas incidents with cascading</text>
-  <text class="desc" x="26" y="107">XGBoost models explained by SHAP, plus hybrid RAG over BSEE and CSB</text>
-  <text class="desc" x="26" y="128">investigation reports.</text>
-  <text class="stack" x="26" y="156">XGBoost &#183; SHAP &#183; FastAPI &#183; Next.js &#183; FAISS &#183; SentenceTransformers</text>
+  <text class="desc" x="26" y="86">Given one failed safety barrier in an oil and gas incident, predicts</text>
+  <text class="desc" x="26" y="107">which others are likely to fail. AUC 0.763, with no accident report</text>
+  <text class="desc" x="26" y="128">shared between training and test. SHAP shows what drove each result.</text>
+  <text class="stack" x="26" y="156">XGBoost &#183; SHAP &#183; FAISS &#183; FastAPI &#183; Next.js</text>
 </svg>

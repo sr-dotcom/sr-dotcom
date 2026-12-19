@@ -1,4 +1,4 @@
-<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Naga Sathwik Reddy Gona. Data Science, Machine Learning, Applied AI.">
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Naga Sathwik Reddy Gona. AI Engineer. LLM and RAG systems, applied ML, data pipelines.">
   <style>
     .name { font: 700 38px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6EDF3; }
     .role { font: 600 19px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #58A6FF; letter-spacing: 0.5px; }
@@ -39,11 +39,11 @@
   </g>
   <g>
     <rect x="66" y="146" width="58" height="4" rx="2" fill="#3FB950"/>
-    <text class="role" x="64" y="185">Data Science &#183; Machine Learning &#183; Applied AI</text>
+    <text class="role" x="64" y="185">AI Engineer &#183; LLM &amp; RAG Systems &#183; Applied ML &#183; Data Pipelines</text>
   </g>
   <g>
-    <text class="meta" x="64" y="219">MS in Data Science and Business Analytics, UNC Charlotte</text>
-    <text class="meta" x="64" y="243">Charlotte, NC &#183; Open to full time DS / ML / AI roles</text>
+    <text class="meta" x="64" y="219">M.S. in Data Science and Business Analytics, UNC Charlotte, May 2026</text>
+    <text class="meta" x="64" y="243">Cary, NC &#183; Open to full-time AI, ML and data roles</text>
   </g>
 
   <!-- neural network motif -->

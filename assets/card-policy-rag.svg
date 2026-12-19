@@ -1,4 +1,4 @@
-<svg width="590" height="176" viewBox="0 0 590 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="policy-rag-assistant">
+<svg width="590" height="176" viewBox="0 0 590 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="policy-rag-assistant. Answers questions about UNC Charlotte academic policy and cites its sources. Embedding search: Recall@4 of 0.90 on 48 questions. On a low score it rewrites the query once, then warns or says “Not found”.">
   <style>
     .title { font: 700 19px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #58A6FF; }
     .desc { font: 400 13.5px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #C9D1D9; }
@@ -21,8 +21,8 @@
   <rect x="474" y="24" width="90" height="22" rx="11" fill="#0D2440" stroke="#1F4874"/>
   <text class="tag" x="519" y="39" text-anchor="middle">LLM &#183; RAG</text>
   <text class="title" x="72" y="45">policy-rag-assistant</text>
-  <text class="desc" x="26" y="86">Citation-grounded assistant for UNC Charlotte academic policy. Every claim</text>
-  <text class="desc" x="26" y="107">traces to a source and out-of-scope questions get refused, not guessed.</text>
-  <text class="desc" x="26" y="128">RAGAS-evaluated with a golden suite and 359 unit tests.</text>
-  <text class="stack" x="26" y="156">FastAPI &#183; Claude &#183; ChromaDB &#183; BM25 + RRF &#183; Docker</text>
+  <text class="desc" x="26" y="86">Answers questions about UNC Charlotte academic policy and cites its</text>
+  <text class="desc" x="26" y="107">sources. Embedding search: Recall@4 of 0.90 on 48 questions. On a low</text>
+  <text class="desc" x="26" y="128">score it rewrites the query once, then warns or says “Not found”.</text>
+  <text class="stack" x="26" y="156">FastAPI &#183; Claude &#183; ChromaDB &#183; BM25 + RRF &#183; RAGAS &#183; Docker</text>
 </svg>
