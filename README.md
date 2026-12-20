@@ -4,50 +4,40 @@
 
 <br/>
 
-**AI engineer, M.S. in Data Science and Business Analytics (UNC Charlotte, May 2026). Open to entry-level AI, machine learning and data engineering jobs anywhere in the U.S.**
+I am an AI engineer who builds LLM applications, machine learning systems and data pipelines. Two applications that I developed with small teams are live, and I run three data pipelines for an education nonprofit. I hold an M.S. in Data Science and Business Analytics from UNC Charlotte and am seeking a full-time role in AI, machine learning or data engineering.
 
-I build LLM apps, machine learning systems and data pipelines. I test again before I ship.
+### Featured projects
 
-### Live now
+**[Policy RAG Assistant](https://github.com/sr-dotcom/policy-rag-assistant)** &nbsp;·&nbsp; [Live application](https://policy.gnsr.dev)<br/>
+An AI assistant that answers questions about UNC Charlotte academic policy and cites the official documents behind its answers. It combines hybrid search with Claude tool calling, and its embedding search placed the right document in the top four results for about 90% of test questions (Recall@4). I was the primary developer on a two-person team.<br/>
+`Python` `FastAPI` `Claude API` `ChromaDB` `RAGAS` `Docker`
 
-| System | What it does | Measured |
-|:---|:---|:---|
-| [Policy RAG Assistant](https://policy.gnsr.dev) ([code](https://github.com/sr-dotcom/policy-rag-assistant)) | Answers university policy questions and cites its sources. Team of two, I was the primary developer | On 48 questions, embedding search found the right document in the top four results about nine times in ten (Recall@4 of 0.90). More than 370 unit tests run on every push |
-| [Bowtie Risk Analytics](https://bowtie.gnsr.dev) ([code](https://github.com/sr-dotcom/bowtie-risk-analytics-oilgas)) | Given one failed safety barrier in an oil and gas incident, such as a pressure relief valve, predicts which others are likely to fail. Team of four: two teammates designed the model; I led the project, re-tested the model and deployed the app | AUC 0.763 ± 0.066 over five folds, with no accident report shared between training and test |
-| Document OCR pipeline* | Fills eight fields from identity and school documents, every three hours | 430 of 431 scheduled runs succeeded, Oct 26 to Dec 18, 2026 |
-| Home-price ETL* | Loads city home prices into Azure SQL every week | Covers the cities of 433 of 452 schools |
-| Applicant intake* | Logs new volunteer applicants every 15 minutes, from emails with a verified sender | Live since Dec 6, 2026 |
+**[Bowtie Risk Analytics](https://github.com/sr-dotcom/bowtie-risk-analytics-oilgas)** &nbsp;·&nbsp; [Live application](https://bowtie.gnsr.dev)<br/>
+When one safety barrier fails at an oil and gas site, this application predicts which others are likely to fail, explains each prediction and finds similar past incidents. I led the four-person team as primary engineer and validated its model with cross-validation grouped by accident report; it reached a mean AUC of 0.76 on reports held out of training.<br/>
+`XGBoost` `SHAP` `FAISS` `FastAPI` `Next.js` `Docker`
 
-<sub>* My work as a volunteer AI engineer at an education nonprofit since July 2026. That code is private.</sub>
+**[Trade Event Pipeline](https://github.com/sr-dotcom/trade-event-pipeline)** &nbsp;·&nbsp; [Walkthrough](https://sr-dotcom.github.io/trade-event-pipeline/)<br/>
+A streaming pipeline that keeps trade data accurate when events arrive late, duplicated or out of order. It processed 50,000 synthetic events with zero data loss and passed every reconciliation check.<br/>
+`PySpark` `Azure Databricks` `Delta Lake` `Azure Event Hubs (Kafka)`
 
-### Also built
+**[Hybrid LSTM-Transformer Model for Stock Market Prediction](https://doi.org/10.1109/AITest66680.2025.00018)** &nbsp;·&nbsp; IEEE AITest 2025<br/>
+A deep learning model that combines price history with sentiment from financial news. It reduced prediction error (RMSE) by 24% compared with the best of three baselines. I am a co-first author of this five-author paper.<br/>
+`PyTorch` `Hugging Face Transformers` `FinBERT`
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/sr-dotcom/trade-event-pipeline">
-        <img src="assets/card-trade.svg" alt="trade-event-pipeline: 50,000 synthetic trade events through Event Hubs and Databricks, none lost" width="100%"/>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://doi.org/10.1109/AITest66680.2025.00018">
-        <img src="assets/card-paper.svg" alt="IEEE AITest 2025 paper: Hybrid LSTM-Transformer Model for Stock Market Prediction" width="100%"/>
-      </a>
-    </td>
-  </tr>
-</table>
+### Experience
 
-### Errors I caught before they went live
+**AI Engineer (Volunteer), Rebecca Everlene Trust Company** &nbsp;·&nbsp; July 2026 – Present<br/>
+Sole engineer of three live data pipelines at an education nonprofit, from requirements to daily operation. The code is private.
 
-- **Bowtie:** our two models scored an AUC of 0.871 and 0.830 on a random split. I re-tested them so that training and test share no accident report. One averaged 0.763, above the 0.70 set beforehand, and was deployed. The other fell to 0.556, so we held it back.
-- **Nonprofit data:** 484 codes in a 554-row dataset pointed to the wrong school. Every code existed in the master list, so a simple lookup had passed them all.
+- **Document extraction:** an OCR pipeline that reads identity and school documents and has eliminated manual data entry for about 70% of applicants with usable files. Over 99% of scheduled runs succeed.
+- **Housing-cost ETL:** a weekly pipeline on Azure Functions and Azure SQL that keeps housing costs current for more than 400 colleges, with monitoring and automated alerts.
+- **Applicant intake:** a Google Apps Script pipeline that verifies the sender of each application email and records new applicants every 15 minutes.
+- **Data validation:** tools that check school codes against school names and caught more than 480 errors that a basic lookup could not detect.
 
 ### Open source
 
-| Status | Project | Contribution |
-|:---|:---|:---|
-| <img src="assets/pill-merged.svg" alt="Merged" height="22"/> | [wemake-services/django-modern-rest](https://github.com/wemake-services/django-modern-rest) | [Renamed the default OpenAPI title and documented OpenAPIConfig fields](https://github.com/wemake-services/django-modern-rest/pull/1109) |
-| <img src="assets/pill-pr.svg" alt="Docs" height="22"/> | [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) | [Quickstart clarification, shipped in v0.51.688](https://github.com/nesquena/hermes-webui/pull/5015) |
+- **[django-modern-rest](https://github.com/wemake-services/django-modern-rest):** documented every field of `OpenAPIConfig`, which configures the generated API documentation ([#1109](https://github.com/wemake-services/django-modern-rest/pull/1109), merged)
+- **[hermes-webui](https://github.com/nesquena/hermes-webui):** documented how chat runs by default and how to connect an external API server ([#5015](https://github.com/nesquena/hermes-webui/pull/5015), released in v0.51.688)
 
 ### Skills
 
